@@ -23,9 +23,7 @@ Feel free to explore the individual lab entries linked above to see what I have 
 **Contact Information:**
 - **Name:** Alejandra
 - **Course:** NET-150
-- **Instructor:** [Instructor's Name]
-- **GitHub Repository:** [Insert Repository Link]
-
+- **Instructor:** LaKysha Patnode
 ---
 
 Thank you for visiting my tech journal!
