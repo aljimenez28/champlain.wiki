@@ -1,0 +1,1 @@
+We were supposed to complete a table of subnetting but I didn't really understand.
