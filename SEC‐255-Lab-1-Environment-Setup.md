@@ -1,5 +1,3 @@
-# Lab 01 – Virtual Firewall and Windows Client Configuration
-
 ## Objective
 
 The purpose of this lab was to set up the foundation of a small enterprise network using Proxmox. I configured a pfSense firewall (fw01) to separate the WAN and LAN, and then deployed a Windows workstation (wks01) on the LAN side to test connectivity.
