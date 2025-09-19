@@ -19,6 +19,7 @@ In this lab I configured a RockyOS virtual machine (**dhcp01**) to join the inte
   * DNS: `10.0.5.5`
   * Search Domain: `yourname.local`
   * Hostname: `dhcp01-yourname`
+* Activate --> Deactivate --> Reactivate
 * **nmcli connection up <profile>** – Bring the connection up after editing.
 * **ping google.com** – Test outside connectivity.
 
