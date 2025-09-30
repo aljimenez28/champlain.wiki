@@ -28,9 +28,9 @@ In this lab I configured a RockyOS virtual machine (**dhcp01**) to join the inte
 * Create a user with admin rights:
 
   ```bash
-  sudo useradd -m -G wheel andrei
-  sudo passwd andrei
-  groups andrei
+  sudo useradd -m -G wheel alejandra
+  sudo passwd alejandra
+  groups alejandra
   ```
 
 ### 3. Connectivity Tests
@@ -57,7 +57,7 @@ In this lab I configured a RockyOS virtual machine (**dhcp01**) to join the inte
 * From WKS01:
 
   ```powershell
-  ssh andrei@dhcp01-yourname
+  ssh alejandra@dhcp01-yourname
   ```
 
 ### 6. File Navigation and Sudo
