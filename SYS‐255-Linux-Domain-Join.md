@@ -44,12 +44,12 @@ nmcli connection up "Wired connection 1"
 <p>These packages enable realm discovery, Kerberos authentication, and automatic home directory creation on domain login.</p>
 <hr>
 <h4>3. Discovered the Active Directory domain</h4>
-<pre><code>realm discover sys255.local
+<pre><code>realm discover alejandra.local
 </code></pre>
 <p>Output confirmed the domain controller responded and could be joined.</p>
 <hr>
 <h4>4. Joined the domain</h4>
-<pre><code>sudo realm join --user=Administrator sys255.local
+<pre><code>sudo realm join --user=alejandra.jimenez-ad alejandra.local
 </code></pre>
 <p>After entering the domain Administrator password, the join completed successfully.</p>
 <p>Verified the join:</p>
@@ -59,10 +59,10 @@ nmcli connection up "Wired connection 1"
 <hr>
 <h4>5. Tested login using Active Directory credentials</h4>
 <p>Used PuTTY to SSH into web01 using a domain account:</p>
-<pre><code>ssh user@sys255.local@web01
+<pre><code>ssh alice@alejandra.local@web01-alejandra
 </code></pre>
 <p>or</p>
-<pre><code>ssh sys255\\user@10.0.5.10
+<pre><code>ssh alejandra.local\\alice@10.0.5.10
 </code></pre>
 <p>Then verified:</p>
 <pre><code>id
