@@ -1,16 +1,9 @@
-<body>
-  <header>
-    <h1>SYS 265 Initial Setup Lab</h1>
-    <div class="meta">
-      <p><strong>Student</strong>: Alejandra Jimenez</p>
-      <p><strong>Course</strong>: SYS 265</p>
-      <p><strong>Instructor</strong>: Joe Eastman</p>
-      <p class="muted small">
-        This page documents my Initial Setup Lab build, verification steps, deliverables, and my weekly journal reflection.
-        It also includes short topical articles on areas that were new or caused trouble.
-      </p>
-    </div>
-  </header>
+**Student:** Alejandra Jimenez  
+**Course:** SYS 265  
+**Instructor:** Joe Eastman  
+
+This page documents my Initial Setup Lab build, verification steps, deliverables, and weekly journal reflection. It also includes topical sections on areas that were new or caused minor issues during setup.
+
 
 
 ## Overview and Goals
