@@ -466,7 +466,7 @@ ansible-playbook -i inventory.txt roles/windows_software.yml -u alejandra.jimene
 ### Verify Installed Packages from mgmt01
 SSH into mgmt01 and run:
 ```powershell
-choco list
+C:\ProgramData\chocolatey\bin\choco.exe list
 ```
 **Note:** The `--local-only` flag has been removed in newer versions of Chocolatey (v2+). Use `choco list` without any flags.
 
