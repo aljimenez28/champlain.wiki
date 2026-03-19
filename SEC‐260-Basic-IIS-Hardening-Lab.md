@@ -39,6 +39,7 @@ This reveals both:
 - Exact version (10.0)
 
 This information aids attackers during reconnaissance.
+<img width="900" height="550" alt="image" src="https://github.com/user-attachments/assets/369491f3-2457-4d22-9392-23fe3534ab01" />
 
 ## Implementation
 
@@ -65,6 +66,7 @@ iisreset
 Rechecked response headers in Chrome:
 
 - Server header was no longer present
+<img width="776" height="453" alt="image" src="https://github.com/user-attachments/assets/e075257e-0ff1-403e-bc64-8d0cbab9c1f5" />
 
 Screenshot captured for deliverable
 
@@ -94,7 +96,7 @@ Prevent users from viewing directory contents through the browser.
 Created test directory and files:
 
 ```
-C:\inetpub\SEC260Site\test\
+C:\inetpub\wwwroot\test\
     ├── hi.txt
     └── hello.txt
 ```
@@ -146,7 +148,9 @@ Result:
 
 - File listing displayed
 
-📸 Screenshot captured
+<img width="539" height="357" alt="image" src="https://github.com/user-attachments/assets/753a2901-773f-4441-8f5e-5d0fb2b10456" />
+
+Screenshot captured
 
 ##  Hardening
 
@@ -277,7 +281,7 @@ Result:
 HTTP/1.1 501 Not Implemented
 ```
 
-## 🧠 Explanation
+## Explanation
 
 - TRACE is not supported by IIS in this configuration
 - This effectively prevents TRACE-based attacks
@@ -290,7 +294,7 @@ Screenshot captured
 
 This lab successfully demonstrated web server hardening techniques using IIS equivalents of Apache configurations:
 
-## ✔ Completed Security Controls
+## Completed Security Controls
 
 - Removed server version disclosure
 - Disabled directory browsing
